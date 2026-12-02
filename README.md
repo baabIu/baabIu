@@ -1,10 +1,10 @@
 <img align="left" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-06-01_102041005.png"> <img align="right" src="https://file.garden/aLb51Fo8eB2dIZRH/image_2026-12-02_140816136.png">
 <div align="center"> ㅤ </div>
 <p align="center">
-im the number 1 fantst fan BTW. ➝
+⟵ im the number 1 fantst fan BTW.
 </p>
 <p align="center">
-⟵ TWO YEARS IN A ROWWWW
+TWO YEARS IN A ROWWWW ➝
 </p>
 <div align="center"> ㅤ </div>
 <div align="center"> ㅤ </div>
